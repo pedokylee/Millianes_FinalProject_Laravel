@@ -1,5 +1,7 @@
 @extends('layouts.app')
 
+@section('title', 'Travel Bohol - About')
+
 @section('content')
 <div class="min-vh-100 rounded-5 d-flex align-items-center justify-content-center text-white bg-gradient-travel py-5">
     <div class="about-content rounded-5 shadow-lg p-5 text-white mx-3 w-100" style="max-width: 1200px;">
